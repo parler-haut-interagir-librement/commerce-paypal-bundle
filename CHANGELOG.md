@@ -6,6 +6,13 @@ All notable changes to `phil/commerce-paypal-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-26
+
+### Changed
+
+- Accepts `phil/commerce-bundle` 0.7, the minor version its main branch opens, as well as 0.6.
+- Accepts `phil/safe-http` 0.6, the minor version its main branch opens, as well as 0.5.1.
+
 ## 0.1.0-alpha - 2026-12-18
 
 It needs phil/commerce-bundle 0.5.7, for `DeclaresCapabilities`.
@@ -32,4 +39,3 @@ It needs phil/commerce-bundle 0.5.7, for `DeclaresCapabilities`.
 
 - Requires `phil/commerce-bundle` 0.6, the minor version released with it, and no earlier one.
 - Accepts `phil/url` 0.3, the minor version its main branch opens, as well as 0.1.6 and 0.2.
-

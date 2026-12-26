@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c5c67620ae3576ee480b8d4049c51f935c08bdf94f40fc890baa4599efc303c4 -->
+<!-- phil-dev source-sha256=3d3a54500e1e1e2c7bf6c86ca69e92c3a64035e48245e06424d1ef84a0bcac33 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/commerce-paypal-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `phil/commerce-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.6.
+- Accepte `phil/safe-http` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.1.
 
 ## 0.1.0-alpha - 2026-12-18
 
@@ -37,4 +44,3 @@ Elle demande phil/commerce-bundle 0.5.7, pour `DeclaresCapabilities`.
 
 - Exige `phil/commerce-bundle` 0.6, la version mineure qui sort avec lui, et aucune plus ancienne.
 - Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.1.6 et 0.2.
-
