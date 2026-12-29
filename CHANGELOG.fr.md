@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3d3a54500e1e1e2c7bf6c86ca69e92c3a64035e48245e06424d1ef84a0bcac33 -->
+<!-- phil-dev source-sha256=27928e8160de3bf4a36bae01579806f96a3edbeed92e6db30084c283a7cfaf20 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/commerce-paypal-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-29
+
+### Sécurité
+
+- Demande `phil/commerce-bundle` 0.8, et n'accepte plus les versions antérieures, où MySQL et MariaDB prenaient l'une pour
+  l'autre deux commandes dont les numéros diffèrent par la casse. Exécutez sa migration sur MySQL et MariaDB.
 
 ## 0.1.1-alpha - 2026-12-26
 
