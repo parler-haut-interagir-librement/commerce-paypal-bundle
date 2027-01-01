@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=27928e8160de3bf4a36bae01579806f96a3edbeed92e6db30084c283a7cfaf20 -->
+<!-- phil-dev source-sha256=ab9021beb0af90a211ff522c383e4a0d79b88b41f224612be1452819432b5dc7 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/commerce-paypal-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2027-01-01
+
+### Modifié
+
+- Accepte `phil/commerce-bundle` 0.9, la version mineure qu'ouvre sa branche principale, ainsi que 0.8.
 
 ## 0.1.2-alpha - 2026-12-29
 
